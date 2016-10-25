@@ -1,1 +1,1 @@
-[[my internal link|Home-ref]]
+[[Home|Home-ref]]
