@@ -1,1 +1,1 @@
-[[Home|Home-ref]]
+[[Home|Home]]
